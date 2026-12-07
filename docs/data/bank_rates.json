@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06",
+  "aggiornato": "2026-12-07",
   "fonte": "https://www.telemutuo.it/",
   "profilo_esempio": "Acquisto prima casa, finanziamento 100%, immobile 150.000€, durata 20 anni",
   "offerte": [
@@ -44,22 +44,22 @@
       "surroga": false
     },
     {
+      "banca": "Banca Monte dei Paschi di Siena",
+      "prodotto": "Mutuo MPS Mio Surroga con garanzia CONSAP",
+      "tipo_tasso": "variabile",
+      "tan": 2.7,
+      "taeg": 2.9,
+      "rata_mensile": 539.9,
+      "durata_anni": 20,
+      "surroga": true
+    },
+    {
       "banca": "Intesa Sanpaolo",
       "prodotto": "XME Mutuo Surroga Green (Coupon Offerta Mutui)",
       "tipo_tasso": "fisso",
       "tan": 3.12,
       "taeg": 3.25,
       "rata_mensile": 560.62,
-      "durata_anni": 20,
-      "surroga": true
-    },
-    {
-      "banca": "Banca Sella",
-      "prodotto": "Mutuo Surroga a Tasso Variabile Green",
-      "tipo_tasso": "variabile",
-      "tan": 3.45,
-      "taeg": 3.65,
-      "rata_mensile": 577.39,
       "durata_anni": 20,
       "surroga": true
     },
@@ -74,12 +74,72 @@
       "surroga": true
     },
     {
+      "banca": "Banco di Sardegna",
+      "prodotto": "Mutuo Facile Fisso Surroga PENISOLA Classi A, B e C",
+      "tipo_tasso": "fisso",
+      "tan": 3.55,
+      "taeg": 3.7,
+      "rata_mensile": 582.53,
+      "durata_anni": 20,
+      "surroga": true
+    },
+    {
+      "banca": "Banca Sella",
+      "prodotto": "Mutuo Surroga a Tasso Fisso Green",
+      "tipo_tasso": "fisso",
+      "tan": 3.55,
+      "taeg": 3.76,
+      "rata_mensile": 582.53,
+      "durata_anni": 20,
+      "surroga": true
+    },
+    {
+      "banca": "BPER",
+      "prodotto": "Mutuo con surrogazione a Tasso Variabile Vantaggio Opzione",
+      "tipo_tasso": "variabile",
+      "tan": 3.75,
+      "taeg": 3.94,
+      "rata_mensile": 592.89,
+      "durata_anni": 20,
+      "surroga": true
+    },
+    {
+      "banca": "Banco BPM",
+      "prodotto": "Mutuo Promo Tasso Variabile Green",
+      "tipo_tasso": "variabile",
+      "tan": 2.97,
+      "taeg": 3.23,
+      "rata_mensile": 553.0,
+      "durata_anni": 20,
+      "surroga": false
+    },
+    {
       "banca": "Crédit Agricole",
       "prodotto": "Mutuo CA Flexi (Classi A e B)",
       "tipo_tasso": "fisso",
-      "tan": 2.99,
-      "taeg": 3.22,
-      "rata_mensile": 554.1,
+      "tan": 3.14,
+      "taeg": 3.37,
+      "rata_mensile": 561.63,
+      "durata_anni": 20,
+      "surroga": false
+    },
+    {
+      "banca": "Banco di Sardegna",
+      "prodotto": "Mutuo Facile - Tasso Variabile Euribor PENISOLA",
+      "tipo_tasso": "variabile",
+      "tan": 3.34,
+      "taeg": 3.67,
+      "rata_mensile": 571.92,
+      "durata_anni": 20,
+      "surroga": false
+    },
+    {
+      "banca": "BPER",
+      "prodotto": "Mutuo a Tasso Variabile Vantaggio Opzione",
+      "tipo_tasso": "variabile",
+      "tan": 3.5,
+      "taeg": 3.87,
+      "rata_mensile": 579.96,
       "durata_anni": 20,
       "surroga": false
     },
