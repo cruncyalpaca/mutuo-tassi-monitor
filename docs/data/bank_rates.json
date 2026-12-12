@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-12",
   "fonte": "https://www.telemutuo.it/",
   "profilo_esempio": "Acquisto prima casa, finanziamento 100%, immobile 150.000€, durata 20 anni",
   "offerte": [
@@ -64,22 +64,22 @@
       "surroga": true
     },
     {
-      "banca": "Banca Sella",
-      "prodotto": "Mutuo Surroga a Tasso Variabile Green",
-      "tipo_tasso": "variabile",
-      "tan": 3.45,
-      "taeg": 3.65,
-      "rata_mensile": 577.39,
-      "durata_anni": 20,
-      "surroga": true
-    },
-    {
       "banca": "Crédit Agricole",
       "prodotto": "Mutuo CA Flexi TV Surroga",
       "tipo_tasso": "variabile",
       "tan": 3.44,
       "taeg": 3.65,
       "rata_mensile": 576.73,
+      "durata_anni": 20,
+      "surroga": true
+    },
+    {
+      "banca": "Banca Sella",
+      "prodotto": "Mutuo Surroga a Tasso Variabile Green",
+      "tipo_tasso": "variabile",
+      "tan": 3.45,
+      "taeg": 3.65,
+      "rata_mensile": 577.39,
       "durata_anni": 20,
       "surroga": true
     },
