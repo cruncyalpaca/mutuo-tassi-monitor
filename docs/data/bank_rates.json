@@ -1,15 +1,15 @@
 {
-  "aggiornato": "2026-12-23",
+  "aggiornato": "2026-12-24",
   "fonte": "https://www.telemutuo.it/",
   "profilo_esempio": "Acquisto prima casa, finanziamento 100%, immobile 150.000€, durata 20 anni",
   "offerte": [
     {
       "banca": "Banco BPM",
-      "prodotto": "Mutuo You Giovani Green Fondo di Garanzia CONSAP",
-      "tipo_tasso": "fisso",
-      "tan": 3.74,
-      "taeg": 3.86,
-      "rata_mensile": 888.63,
+      "prodotto": "Mutuo You Giovani Green Consap Tasso Variabile",
+      "tipo_tasso": "variabile",
+      "tan": 3.02,
+      "taeg": 3.11,
+      "rata_mensile": 833.25,
       "durata_anni": 20,
       "surroga": false
     },
@@ -55,21 +55,21 @@
     },
     {
       "banca": "Crédit Agricole",
-      "prodotto": "Mutuo CA Flexi TV Surroga",
-      "tipo_tasso": "variabile",
-      "tan": 3.44,
-      "taeg": 3.65,
-      "rata_mensile": 576.73,
+      "prodotto": "Mutuo CA Flexi (Classi A e B)",
+      "tipo_tasso": "fisso",
+      "tan": 3.5,
+      "taeg": 3.73,
+      "rata_mensile": 579.96,
       "durata_anni": 20,
-      "surroga": true
+      "surroga": false
     },
     {
       "banca": "Banca Sella",
-      "prodotto": "Mutuo Surroga a Tasso Variabile Green",
-      "tipo_tasso": "variabile",
-      "tan": 3.45,
-      "taeg": 3.65,
-      "rata_mensile": 577.39,
+      "prodotto": "Mutuo Surroga a Tasso Fisso Green",
+      "tipo_tasso": "fisso",
+      "tan": 3.55,
+      "taeg": 3.76,
+      "rata_mensile": 582.53,
       "durata_anni": 20,
       "surroga": true
     },
